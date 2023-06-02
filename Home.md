@@ -30,7 +30,7 @@ It validates the payload object values and, if it is successful, send the payloa
 
 ## ProductionPlan.Core.Services.ProductionService
 ### GetPowerGenerationUnits
-This function maps powerplants from the received json object to PowerGenerationUnit objects.  
+This function maps powerplants from the received model object to PowerGenerationUnit objects.  
 This type of object permits to associate some calculated values to each powerplant.
 
 ### PlanMaximalProduction
@@ -49,7 +49,7 @@ The target load is reachable if the sum of all PMax of the powerplants in the co
 
 ### GetAllPossibleCombinations
 This recursive function 
-  * takes each powerplant (as _PowerGenerationUnit _object)
+  * takes each powerplant (as _PowerGenerationUnit_ object)
   * and create all lists of combinations possible with all other powerplants in the received list by calling itself again and again until the last powerplant of the list
   * and then returns a list of all combinations lists possible found
 
