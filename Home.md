@@ -5,7 +5,7 @@ Welcome to the ENGIE.ProductionPlan wiki, I explain here how the alogorithm and 
 ### PlanProduction
 It is the core function which manages the main part of the process.  
 It works as follow :
-1. Receives the payload object (from json)
+1. Receives the payload object (from the controller)
 2. Calls function "**GetPowerGenerationUnits**" in order to map each powerplant to PowerGenerationUnit object.   
 Each object will contain its name, type and efficiency but also its calculated PMin (Minimal production), PMax (Maximal production) and ProductionCostPerMwh.
 3. Now that the real production is calculable, we can check the target load feasibility :  
